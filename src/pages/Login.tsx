@@ -32,13 +32,13 @@ export default function Login() {
     return (
         <div className="min-h-screen bg-gradient-to-br from-primary-600 via-primary-700 to-primary-900 flex items-center justify-center p-4">
             <div className="w-full max-w-md">
-                {/* Logo */}
+                {/* Logo Text - Clean & Professional */}
                 <div className="text-center mb-8">
-                    <div className="inline-flex items-center justify-center w-20 h-20 bg-white rounded-2xl shadow-lg mb-4 overflow-hidden">
-                        <img src="/src/assets/logo.jpg" alt="Logo" className="w-full h-full object-cover" />
-                    </div>
-                    <h1 className="text-2xl font-bold text-white">Agencia de Limpieza Rio Ma</h1>
-                    <p className="text-white/70 mt-2">Bienvenido de vuelta</p>
+                    <h1 className="text-5xl font-black text-white tracking-widest leading-none mb-2">RIO MA</h1>
+                    <p className="text-blue-100 text-sm tracking-[0.2em] font-medium uppercase">
+                        Agencia de Limpieza
+                    </p>
+                    <p className="text-white/70 mt-6 font-light">Bienvenido de vuelta</p>
                 </div>
 
                 {/* Form Card */}
